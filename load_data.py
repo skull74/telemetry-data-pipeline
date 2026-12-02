@@ -6,12 +6,13 @@ with open("telemetry_logs.json","r")as f:
 print(f"Loaded {len(data['sessions'])} sessions and {len(data['events'])} events from JSON")
 
 # Connect to PostgreSQL
+# Write your username, password and database in following.
 conn = psycopg2.connect(
     host="localhost",
-    port="5432",
-    database="telemetry",
-    user="postgres",
-    password="aditya123"
+    port="port",
+    database="database_name",
+    user="username",
+    password="password"
 
 
 )
