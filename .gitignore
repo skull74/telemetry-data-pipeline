@@ -1,3 +1,8 @@
+.env
 telemetry_logs.json
 __pycache__/
 *.pyc
+context.md
+.venv-dbt/
+dbt/logs/
+dbt/target/
