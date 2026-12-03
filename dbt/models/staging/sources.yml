@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: telemetry
+    schema: public
+    tables:
+      - name: dim_sessions
+      - name: fact_telemetry
